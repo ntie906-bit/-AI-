@@ -1,22 +1,22 @@
 {
-  "version": "0.16.7",
-  "notes": "v0.16.7 客户跟踪行截断优化（4号方案）：定列宽不横向溢出、长名两行截断、菜单浮出向上弹、表头吸顶、小屏收联系人列",
+  "version": "0.16.8",
+  "notes": "v0.16.8 客户跟踪阻滞列显示阻塞点（阻滞阶段名+备注阻滞说明摘录，悬停看全文）",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "373d63cfd9cb1e68aea3f4cd3df5338ab53206b9919c062116a02b8c4f67d45c",
-      "size": 1314501
+      "sha256": "c8e50f4f569c3e41aa01a66812882cfe472031af726a192474078fc74ae55034",
+      "size": 1315593
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "f8a6ee97081f1f44d6c037140ec4e5e7ddafc1b59fa59c79762263afe3b98a17",
+      "sha256": "66e39302892cf4fd7b0d1887a80ad9c82eaf9d9577b9b0763546cbbfc94c2e7a",
       "size": 3852
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "F9KSM/iaH2zd1dtUy5ae19ZRV2mVC+hLBEfGuGTn9VcOITlgJuNgYYBDTMXWLljlkj0QHWfQ15C6ckMV4AXOCg=="
+  "signature": "7vCd4/luFaWo5uGCx7t08Gxm1JRg0/K1NfI9KIqegBj3R7jdCIUZOpwU0xB3uyxZtqlbM5XQpHj+qug3WUEBBw=="
 }
