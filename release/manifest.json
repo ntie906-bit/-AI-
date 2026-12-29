@@ -1,0 +1,20 @@
+{
+  "version": "0.15.8",
+  "notes": "贾维斯助手 v0.15.8（图片模板模块升级）。本清单为全自动发布通道验证：文件直接存仓库 release/ 目录，客户端读 raw manifest，不再依赖手动建 Release。",
+  "kind": "small",
+  "files": [
+    {
+      "encoding": "base64",
+      "name": "app.asar",
+      "sha256": "d2cbc437b0cfdce805726d6fa942c43726ea42a9177e932194208ed155bcd723",
+      "size": 1282002,
+      "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64"
+    },
+    {
+      "name": "Info.plist",
+      "sha256": "39903a033642a2fd52c737b962f1aae6847e8f072df60dcf3ce28cbd735f020f",
+      "size": 3852,
+      "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist"
+    }
+  ]
+}
