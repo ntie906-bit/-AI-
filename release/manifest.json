@@ -1,22 +1,22 @@
 {
-  "version": "0.16.11",
-  "notes": "v0.16.11 隐私四项：客户防丢、停静默学习、应用锁、数据去向页",
+  "version": "0.16.12",
+  "notes": "贾维斯助手 v0.16.12：修8号锁屏漏洞（立即锁定隐藏聊天视图、启动锁不预建账号视图、语音转写翻译查翻译开关）",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "13224db280a182574204e3803ca9073f446aa370bcde71a05f8ac8b45812d998",
-      "size": 1338425
+      "sha256": "244aba1fd16494a819b370481dd833bc9c2f9458193942bcb5f3fad81e363318",
+      "size": 1341301
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "b34c65901f97563e22b203e91678cc3f017d0c5a7f3733648d1b357c38d5fd60",
+      "sha256": "9156627e76da5d8f93a16a7d09e2450df0c270286fffb771b5fcccc7e9374197",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "sJ2DjWrPsq8BJBvy8DyUrWRbCZh/c2eUjxfP3cwSZui03KzGupuGimNfeIkzaXelVcZz2GDxmlwt6S+FW7A3Cg=="
+  "signature": "lVisXd7Gj++YMU2QcGoJTVPqzEzlTVu9lJ8vl5X+n40tjkv752hkIH3UAibX29D4yD+cFG0/nvetvRrrCUKpDQ=="
 }
