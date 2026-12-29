@@ -1,22 +1,22 @@
 {
-  "version": "0.16.12",
-  "notes": "贾维斯助手 v0.16.12：修8号锁屏漏洞（立即锁定隐藏聊天视图、启动锁不预建账号视图、语音转写翻译查翻译开关）",
+  "version": "0.16.13",
+  "notes": "贾维斯助手 v0.16.13：Gemini隐私自查收口（合并判新/客户防丢/限流落盘/备份锁态/preload停记录）",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "244aba1fd16494a819b370481dd833bc9c2f9458193942bcb5f3fad81e363318",
-      "size": 1341301
+      "sha256": "088c74e50ec39af739d76223df9ed2128d626d15e6490c9cddcd908451aba1a3",
+      "size": 1343582
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "9156627e76da5d8f93a16a7d09e2450df0c270286fffb771b5fcccc7e9374197",
+      "sha256": "c0fb832bfeda7e594204ced20e0a00c375b1a9f3b48d7ebc1ebed59774a887e7",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "lVisXd7Gj++YMU2QcGoJTVPqzEzlTVu9lJ8vl5X+n40tjkv752hkIH3UAibX29D4yD+cFG0/nvetvRrrCUKpDQ=="
+  "signature": "YiCb9tQyoki6aNucxQTuS7apZPG2UYAqzxgiFHy0NC+dFcPTods6OQSG/UkpFAnF350UeG9zqLv+/KGbzbqpDA=="
 }
