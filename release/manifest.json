@@ -1,22 +1,22 @@
 {
-  "version": "0.16.6",
-  "notes": "v0.16.6 8号安全修复：删号清登录态防串号、备份导入白名单、拆三把钥匙",
+  "version": "0.16.7",
+  "notes": "v0.16.7 客户跟踪行截断优化（4号方案）：定列宽不横向溢出、长名两行截断、菜单浮出向上弹、表头吸顶、小屏收联系人列",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "f9e5115c85e599424cb625464e61966654c52ff59e25a2fc617b036ea2710b1a",
-      "size": 1312850
+      "sha256": "373d63cfd9cb1e68aea3f4cd3df5338ab53206b9919c062116a02b8c4f67d45c",
+      "size": 1314501
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "7d1eb03ea40df59d8228c93890e1ba0887abe2e2297995af11e032d760a57705",
+      "sha256": "f8a6ee97081f1f44d6c037140ec4e5e7ddafc1b59fa59c79762263afe3b98a17",
       "size": 3852
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "P88ekrqF0cRuSVne2H/Od3J0RfFxRNyRxZ7Bxb00jqhp1i3HwmZ1iPHJDtrReFeoWhabpst42HcKgd/sfWfSCw=="
+  "signature": "F9KSM/iaH2zd1dtUy5ae19ZRV2mVC+hLBEfGuGTn9VcOITlgJuNgYYBDTMXWLljlkj0QHWfQ15C6ckMV4AXOCg=="
 }
