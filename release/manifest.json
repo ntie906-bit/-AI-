@@ -1,22 +1,22 @@
 {
-  "version": "0.16.4",
-  "notes": "v0.16.4 更新清单签名验签、失败注入与脏数据测试、旧模块隔离",
+  "version": "0.16.5",
+  "notes": "v0.16.5 一键小更新修复：暂存改名避 Electron asar 拦截，失败可重试",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "34b7b95897f20912e2c89e642786c127581fb2c121320ff0b7b3c6088fe879d2",
-      "size": 1306856
+      "sha256": "cfe02a871efd74a88b8e9b9c1c31b792a33d4e92ce91ab13b13a0d2703726a4f",
+      "size": 1308247
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "0c3afcceca802cf37939d23990519f4e9ace0c7fa49013be6b605c54b544e459",
+      "sha256": "95087643faea947ba59f5b1d7e57469a826acaa405764f16946d661d0c9b4d9c",
       "size": 3852
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "eb1yvfF3GIFSVpynrgWkZPQEdNKq9yLyTpQ/zVr6SKBFlLcyJ71JrTjEjH++KUx+nZtaWrHTF9OR83A2HD8TDA=="
+  "signature": "+s27q56SirBKlnh9PtAWrvq1C1jKyPfzFY/j0MhOrja/WGyUWfTE9omnjxysHeWP37r0g3FG+H7BY/emZvbtDA=="
 }
