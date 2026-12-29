@@ -1,22 +1,22 @@
 {
-  "version": "0.16.13",
-  "notes": "贾维斯助手 v0.16.13：Gemini隐私自查收口（合并判新/客户防丢/限流落盘/备份锁态/preload停记录）",
+  "version": "0.16.14",
+  "notes": "贾维斯助手 v0.16.14：TG中文翻译双发修复（只发译文，不再中英文各一条）",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "088c74e50ec39af739d76223df9ed2128d626d15e6490c9cddcd908451aba1a3",
-      "size": 1343582
+      "sha256": "9f382fdd17ba4d68a99de9ee5f45e5e433adc5f158c3484d576a83afaf6cac44",
+      "size": 1345795
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "c0fb832bfeda7e594204ced20e0a00c375b1a9f3b48d7ebc1ebed59774a887e7",
+      "sha256": "f1e3cc691e66844a471129a752ee79131c9821db8044789876a97bc3141aee55",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "YiCb9tQyoki6aNucxQTuS7apZPG2UYAqzxgiFHy0NC+dFcPTods6OQSG/UkpFAnF350UeG9zqLv+/KGbzbqpDA=="
+  "signature": "f9Rm6LUjMkV+wEIy2hddNcjNEsu2D8gX7TahcqAtPsb1bh7AtVEdS6qZtMDpNgEhSyD933Qw6nluCpb5U4E4Bw=="
 }
