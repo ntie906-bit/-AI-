@@ -1,22 +1,22 @@
 {
-  "version": "0.16.16",
-  "notes": "贾维斯助手 v0.16.16 竞品借鉴四件套（国家时间/快捷短语/待办提醒/快速聊天）",
+  "version": "0.16.17",
+  "notes": "贾维斯助手 v0.16.17 回退版：内容回到 v0.16.15（撤掉 v0.16.16 国家时间/快捷短语/待办提醒/快速聊天），升号发布，点检查更新即可回退，账号与客户数据不动",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "f1214c0f8df10ab7743a5c100d0526e9c095ec4ce4a8f853054702ae4874dd02",
-      "size": 1375742
+      "sha256": "812d15939d08eb41e733f15bc2a3529db6556908ee33039c31bde87c714727f6",
+      "size": 1356093
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "7b8cf22cd853909db45815e573934e15a34ac08477017f240b7fd89162f8a77a",
+      "sha256": "ab947c55dc35fe53518ff61eba0f9dd8f0e12de4160926c51faa761d0a9708ff",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "3oOG4Qn/p5vsP0b+Vjc7Ev5f3wTFCrPEZxABsyPRw2ZWRa6luoRBaWNSetAFcrRDxLIbmqaZ71pv6oaqFkyhDg=="
+  "signature": "3wnXU98jPRgwkETi8zvL+TjGpvjPctNn1o/V2pKhypxazeU1F4FyYV+UTVFkmjrukRAIWPLkILTZRMgnjaAyCQ=="
 }
