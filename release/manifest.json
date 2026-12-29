@@ -1,22 +1,22 @@
 {
-  "version": "0.16.10",
-  "notes": "v0.16.10 客户跟踪只看阻滞筛选含阻滞说明",
+  "version": "0.16.11",
+  "notes": "v0.16.11 隐私四项：客户防丢、停静默学习、应用锁、数据去向页",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "e7e9a3bb51362fec1f989364232af39fbe3d306709665ec4821bf3a191ce0b23",
-      "size": 1316478
+      "sha256": "13224db280a182574204e3803ca9073f446aa370bcde71a05f8ac8b45812d998",
+      "size": 1338425
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "5144163512d7ccbd7ec68bd6972c52f3433dbbb61905979f82e5f8cfb2201c04",
+      "sha256": "b34c65901f97563e22b203e91678cc3f017d0c5a7f3733648d1b357c38d5fd60",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "0OLeah5AncyjnokmJSfCKRyujJho5Dt23A6msZVqT60e+ECdlXsr7+aai1HV8vEdxwfzU0gkC58db0043Cc4Bg=="
+  "signature": "sJ2DjWrPsq8BJBvy8DyUrWRbCZh/c2eUjxfP3cwSZui03KzGupuGimNfeIkzaXelVcZz2GDxmlwt6S+FW7A3Cg=="
 }
