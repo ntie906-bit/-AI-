@@ -1,20 +1,22 @@
 {
-  "version": "0.16.3",
-  "notes": "贾维斯助手 v0.16.3：客户跟踪布局优化、修残留文案、顶栏检查更新、一键更新全自动",
+  "version": "0.16.4",
+  "notes": "v0.16.4 更新清单签名验签、失败注入与脏数据测试、旧模块隔离",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "3e5af89e0dd3d95a7cafa56fff9049fde82e9b7d90e54ff0cf01af4c567f1d08",
-      "size": 1301001
+      "sha256": "34b7b95897f20912e2c89e642786c127581fb2c121320ff0b7b3c6088fe879d2",
+      "size": 1306856
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "241cc5bed85be00dd92816042f3e9eb53fd0d34b437c2d4243aaae3ee954dcf7",
+      "sha256": "0c3afcceca802cf37939d23990519f4e9ace0c7fa49013be6b605c54b544e459",
       "size": 3852
     }
-  ]
+  ],
+  "signatureAlg": "ed25519",
+  "signature": "eb1yvfF3GIFSVpynrgWkZPQEdNKq9yLyTpQ/zVr6SKBFlLcyJ71JrTjEjH++KUx+nZtaWrHTF9OR83A2HD8TDA=="
 }

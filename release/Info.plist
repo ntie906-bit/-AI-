@@ -17,9 +17,9 @@
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>0.16.3</string>
+    <string>0.16.4</string>
     <key>CFBundleVersion</key>
-    <string>0.16.3</string>
+    <string>0.16.4</string>
     <key>DTCompiler</key>
     <string>com.apple.compilers.llvm.clang.1_0</string>
     <key>DTSDKBuild</key>
@@ -37,7 +37,7 @@
         <key>algorithm</key>
         <string>SHA256</string>
         <key>hash</key>
-        <string>f2dad1827cacddab9bde26dd0007a4337503b0463dbbba0cdf25f8704dfca80e</string>
+        <string>cec70c65c6bd9fbb9c6c728fcc5ff72206cfc597b2571839aaa5c5ce49e9cdb5</string>
       </dict>
     </dict>
     <key>LSApplicationCategoryType</key>
