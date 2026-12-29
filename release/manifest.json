@@ -1,22 +1,22 @@
 {
-  "version": "0.16.8",
-  "notes": "v0.16.8 客户跟踪阻滞列显示阻塞点（阻滞阶段名+备注阻滞说明摘录，悬停看全文）",
+  "version": "0.16.9",
+  "notes": "v0.16.9 客户跟踪「只看阻滞」复选框紧凑对齐",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "c8e50f4f569c3e41aa01a66812882cfe472031af726a192474078fc74ae55034",
-      "size": 1315593
+      "sha256": "12973516ebf0cdeefba7bc2c8c8d552a2a42526b74dcf951acd8fdc64d622a05",
+      "size": 1315919
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "66e39302892cf4fd7b0d1887a80ad9c82eaf9d9577b9b0763546cbbfc94c2e7a",
+      "sha256": "962e023ef60177886c74fce38ef3e42aba132f167a553cbef4168185e1535593",
       "size": 3852
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "7vCd4/luFaWo5uGCx7t08Gxm1JRg0/K1NfI9KIqegBj3R7jdCIUZOpwU0xB3uyxZtqlbM5XQpHj+qug3WUEBBw=="
+  "signature": "ZuRxeDwoVJlX7JsDLEUX/GpWZ9CRYpI4TRkT9FRM/eDONoSjzOxNuSIBP6+kbG03zuc6gI7iVgRY2lEMTWcEBA=="
 }
