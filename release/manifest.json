@@ -1,22 +1,22 @@
 {
-  "version": "0.16.9",
-  "notes": "v0.16.9 客户跟踪「只看阻滞」复选框紧凑对齐",
+  "version": "0.16.10",
+  "notes": "v0.16.10 客户跟踪只看阻滞筛选含阻滞说明",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "12973516ebf0cdeefba7bc2c8c8d552a2a42526b74dcf951acd8fdc64d622a05",
-      "size": 1315919
+      "sha256": "e7e9a3bb51362fec1f989364232af39fbe3d306709665ec4821bf3a191ce0b23",
+      "size": 1316478
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "962e023ef60177886c74fce38ef3e42aba132f167a553cbef4168185e1535593",
-      "size": 3852
+      "sha256": "5144163512d7ccbd7ec68bd6972c52f3433dbbb61905979f82e5f8cfb2201c04",
+      "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "ZuRxeDwoVJlX7JsDLEUX/GpWZ9CRYpI4TRkT9FRM/eDONoSjzOxNuSIBP6+kbG03zuc6gI7iVgRY2lEMTWcEBA=="
+  "signature": "0OLeah5AncyjnokmJSfCKRyujJho5Dt23A6msZVqT60e+ECdlXsr7+aai1HV8vEdxwfzU0gkC58db0043Cc4Bg=="
 }
