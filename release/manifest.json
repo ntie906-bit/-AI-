@@ -1,22 +1,22 @@
 {
-  "version": "0.16.14",
-  "notes": "贾维斯助手 v0.16.14：TG中文翻译双发修复（只发译文，不再中英文各一条）",
+  "version": "0.16.15",
+  "notes": "贾维斯助手 v0.16.15 新消息提示音（WA/TG 新来信叮咚、顶栏可开关默认开、锁屏不响、连发节流）",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "9f382fdd17ba4d68a99de9ee5f45e5e433adc5f158c3484d576a83afaf6cac44",
-      "size": 1345795
+      "sha256": "27c2661a8fc9fbffd554df650dd53d32cd8613fb2edb22256dfd7b07d3c39418",
+      "size": 1355971
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "f1e3cc691e66844a471129a752ee79131c9821db8044789876a97bc3141aee55",
+      "sha256": "d60c31974ea91f7225fe694f42aae2203e227aceb9ac0ba3592da10a48f0cac2",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "f9Rm6LUjMkV+wEIy2hddNcjNEsu2D8gX7TahcqAtPsb1bh7AtVEdS6qZtMDpNgEhSyD933Qw6nluCpb5U4E4Bw=="
+  "signature": "mkvM2HqBs2eiEQ60vO00SmDAl9P0yRejqZfXcyAWDt3NkEJeJHqqAAherMrZCVUknvwSnD9vNSu+b3RgK9gfBA=="
 }
