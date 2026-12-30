@@ -1,22 +1,22 @@
 {
-  "version": "0.16.18",
-  "notes": "v0.16.18 会话搜索/标签/客户跟踪/翻译/客户语言合并顶栏",
+  "version": "0.16.19",
+  "notes": "v0.16.19 黑屏自愈：白底/看门狗自动重载/无响应重建/顶栏重新加载按钮+提示音防噪",
   "kind": "small",
   "files": [
     {
       "name": "app.asar",
       "encoding": "base64",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/app.asar.b64",
-      "sha256": "7a4d488700739400898219396fb02ca8658978c4047b406b3a382f48cc4f2b2c",
-      "size": 1357085
+      "sha256": "e61815a5216a9c119fbf3df51bd7cee95a1c8df3d47c830721912d131179efd0",
+      "size": 1367208
     },
     {
       "name": "Info.plist",
       "url": "https://raw.githubusercontent.com/ntie906-bit/-AI-/main/release/Info.plist",
-      "sha256": "6c839944d8e5a9de3b19a2eab062f58b00885675b7f87aaf06df1ddfb90620f9",
+      "sha256": "b3a342d572a9d9beff2539dd4b26e340f0d9fbcf71b351e3a9bdbf6d355623fb",
       "size": 3854
     }
   ],
   "signatureAlg": "ed25519",
-  "signature": "8EZ5rfEf9DPfrKtV5o34gBx38a665KEf6oJFV1yvVGQ9/rpAAlEQe7blzLVZ4AkhdfaCRcP1bmEnyqVt/n8UCQ=="
+  "signature": "ofi9TrdpWL52WKrfod6KpUz4kE1B1WRxtf+8s8V8QeKya0n7tegFRL/kURfnmLlZEPE3rE3GUA+LcMhTDsI5Cg=="
 }
